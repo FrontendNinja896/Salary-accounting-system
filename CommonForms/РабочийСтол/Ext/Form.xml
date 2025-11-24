@@ -1,0 +1,262 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<ButtonGroup name="Документв" id="1">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Документв</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Документв</v8:content>
+					</v8:item>
+				</ToolTip>
+				<ExtendedTooltip name="ДокументвРасширеннаяПодсказка" id="2"/>
+			</ButtonGroup>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Справочники" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Справочники</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Справочники</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="СправочникиРасширеннаяПодсказка" id="16"/>
+			<ChildItems>
+				<Button name="СправочникСотрудник" id="17">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.СправочникСотрудник</CommandName>
+					<ExtendedTooltip name="СправочникСотрудникРасширеннаяПодсказка" id="18"/>
+				</Button>
+				<Button name="СправочникДолжность" id="19">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.СправочникДолжность</CommandName>
+					<ExtendedTooltip name="СправочникДолжностьРасширеннаяПодсказка" id="20"/>
+				</Button>
+				<Button name="СправочникПодразделение" id="21">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.СправочникПодразделение</CommandName>
+					<ExtendedTooltip name="СправочникПодразделениеРасширеннаяПодсказка" id="22"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Документы" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ДокументыРасширеннаяПодсказка" id="6"/>
+			<ChildItems>
+				<Button name="ПриёмНаРаботу" id="3">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ПриёмНаРаботу</CommandName>
+					<ExtendedTooltip name="ПриёмНаРаботуРасширеннаяПодсказка" id="4"/>
+				</Button>
+				<Button name="КадровоеПеремещение" id="7">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.КадровоеПеремещение</CommandName>
+					<ExtendedTooltip name="КадровоеПеремещениеРасширеннаяПодсказка" id="8"/>
+				</Button>
+				<Button name="Увольнение" id="9">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Увольнение</CommandName>
+					<ExtendedTooltip name="УвольнениеРасширеннаяПодсказка" id="10"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="РегистрыСведений" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Регистры сведений</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Регистры сведений</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="РегистрыСведенийРасширеннаяПодсказка" id="12"/>
+			<ChildItems>
+				<Button name="УчётСотрудников" id="13">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.УчётСотрудников</CommandName>
+					<ExtendedTooltip name="УчётСотрудниковРасширеннаяПодсказка" id="14"/>
+				</Button>
+				<Button name="УчётПеремещения" id="23">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.УчётПеремещения</CommandName>
+					<ExtendedTooltip name="УчётПеремещенияРасширеннаяПодсказка" id="24"/>
+				</Button>
+				<Button name="УчётУвольнения" id="25">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.УчётУвольнения</CommandName>
+					<ExtendedTooltip name="УчётУвольненияРасширеннаяПодсказка" id="26"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes/>
+	<Commands>
+		<Command name="ПриёмНаРаботу" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Приём на работу</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Приём на работу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПриёмНаРаботу</Action>
+		</Command>
+		<Command name="КадровоеПеремещение" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кадровое перемещение</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кадровое перемещение</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КадровоеПеремещение</Action>
+		</Command>
+		<Command name="Увольнение" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Увольнение</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Увольнение</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Увольнение</Action>
+		</Command>
+		<Command name="УчётСотрудников" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учёт сотрудников</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учёт сотрудников</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УчётСотрудников</Action>
+		</Command>
+		<Command name="СправочникСотрудник" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Справочник сотрудник</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Справочник сотрудник</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СправочникСотрудник</Action>
+		</Command>
+		<Command name="СправочникДолжность" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Справочник должность</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Справочник должность</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СправочникДолжность</Action>
+		</Command>
+		<Command name="СправочникПодразделение" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Справочник подразделение</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Справочник подразделение</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СправочникПодразделение</Action>
+		</Command>
+		<Command name="УчётПеремещения" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учёт перемещения</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учёт перемещения</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УчётПеремещения</Action>
+		</Command>
+		<Command name="УчётУвольнения" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учёт увольнения</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учёт увольнения</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УчётУвольнения</Action>
+		</Command>
+	</Commands>
+</Form>

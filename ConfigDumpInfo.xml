@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Должность" id="c6d14b0a-875d-438f-a6ac-37a27a05a628" configVersion="35e15560a536244c82bf3e3516dcc79000000000"/>
+		<Metadata name="Catalog.Должность.AdditionalIndexes" id="c6d14b0a-875d-438f-a6ac-37a27a05a628.1d" configVersion="990c0676b8cf9344982bd347131a71b400000000"/>
+		<Metadata name="Catalog.Должность.Form.ФормаЭлемента" id="17d1ef65-a737-42ba-855c-4b5e29211b56" configVersion="7bfcf813b8935342b888abfa4aff5b6c00000000"/>
+		<Metadata name="Catalog.Должность.Form.ФормаЭлемента.Form" id="17d1ef65-a737-42ba-855c-4b5e29211b56.0" configVersion="f7fa85257256a24d90eaa75b6613ee9800000000"/>
+		<Metadata name="Catalog.Должность.Help" id="c6d14b0a-875d-438f-a6ac-37a27a05a628.1" configVersion="21f184681d41f245b3e58edd23ccf63900000000"/>
+		<Metadata name="Catalog.Должность.ManagerModule" id="c6d14b0a-875d-438f-a6ac-37a27a05a628.3" configVersion="89bade8e317ddf42b76e4f118985858600000000"/>
+		<Metadata name="Catalog.Должность.ObjectModule" id="c6d14b0a-875d-438f-a6ac-37a27a05a628.0" configVersion="0864b1e5dba1b5468a2b274eb2dda01000000000"/>
+		<Metadata name="Catalog.Должность.Predefined" id="c6d14b0a-875d-438f-a6ac-37a27a05a628.1c" configVersion="302f55a6c817d449a99dffa293f67a4100000000"/>
+		<Metadata name="Catalog.Подразделение" id="353a8584-626b-47b4-8725-60c528508b34" configVersion="02c313c81426eb47b5462c20a7d06d6600000000">
+			<Metadata name="Catalog.Подразделение.Attribute.Адрес" id="fce843d3-e7d9-4f9c-9f48-b5d47baa2019"/>
+		</Metadata>
+		<Metadata name="Catalog.Подразделение.AdditionalIndexes" id="353a8584-626b-47b4-8725-60c528508b34.1d" configVersion="8b5cf5d1eefe4c45ba61a3c26de0b18b00000000"/>
+		<Metadata name="Catalog.Подразделение.Form.ФормаЭлемента" id="5d31fe91-d93e-47e6-9c38-51046ff9f659" configVersion="dc9aba4254ee2c4c8fc715a6948664f900000000"/>
+		<Metadata name="Catalog.Подразделение.Form.ФормаЭлемента.Form" id="5d31fe91-d93e-47e6-9c38-51046ff9f659.0" configVersion="128d0f5eff7c7a448dd4fed987f38d2a00000000"/>
+		<Metadata name="Catalog.Подразделение.Help" id="353a8584-626b-47b4-8725-60c528508b34.1" configVersion="f30ba3664700a545b6b61c5fd2afcea100000000"/>
+		<Metadata name="Catalog.Подразделение.ManagerModule" id="353a8584-626b-47b4-8725-60c528508b34.3" configVersion="dd3a429a01c376438a0ce5320f5b7fcf00000000"/>
+		<Metadata name="Catalog.Подразделение.ObjectModule" id="353a8584-626b-47b4-8725-60c528508b34.0" configVersion="be79cd9ea35fa142baa80e2889c828df00000000"/>
+		<Metadata name="Catalog.Подразделение.Predefined" id="353a8584-626b-47b4-8725-60c528508b34.1c" configVersion="8aa87289d6d0884cbd93a653d1467fb300000000"/>
+		<Metadata name="Catalog.Сотрудник" id="da08a9e0-572b-4bf6-a429-96aa0c23ad1a" configVersion="3d00ee6a11500d45873eb47b24a0902700000000">
+			<Metadata name="Catalog.Сотрудник.Attribute.ДатаРождения" id="239f2839-cbde-441e-bebe-3640484a8694"/>
+		</Metadata>
+		<Metadata name="Catalog.Сотрудник.Form.ФормаЭлемента" id="514f3c83-197e-47f3-9277-cb01975308ee" configVersion="9eb45360ef4b9e44b25f0d84ceb6cd6d00000000"/>
+		<Metadata name="Catalog.Сотрудник.Form.ФормаЭлемента.Form" id="514f3c83-197e-47f3-9277-cb01975308ee.0" configVersion="4ce29ff2bfedca44a51ac876be62f9a400000000"/>
+		<Metadata name="CommonForm.РабочийСтол" id="1d3f12e6-116d-4b66-b08b-be7601dbba78" configVersion="d83b014642e74a4795c64fd387a29c6000000000"/>
+		<Metadata name="CommonForm.РабочийСтол.Form" id="1d3f12e6-116d-4b66-b08b-be7601dbba78.0" configVersion="c2124b7130a2714181f5f6793853c5e700000000"/>
+		<Metadata name="Configuration.Конфигурация" id="a2283120-4738-439d-8e0f-66b1763c5f31" configVersion="52688477fefe684792709777c5e57b5900000000"/>
+		<Metadata name="Configuration.Конфигурация.ManagedApplicationModule" id="1b589e11-a572-43df-9ddf-8842c6342b29.6" configVersion="0e630d1ac9de054f845b3732510c37d500000000"/>
+		<Metadata name="Document.КадровоеПеремещение" id="5c6b9442-f339-4f72-a2e7-1ccbc3163d2a" configVersion="538290fb589c3b47a34368c0fd2e946e00000000">
+			<Metadata name="Document.КадровоеПеремещение.TabularSection.Сотрудники.Attribute.Оклад" id="37c31d1d-ad0c-4657-b3b3-b150269e18a2"/>
+			<Metadata name="Document.КадровоеПеремещение.TabularSection.Сотрудники.Attribute.Должность" id="3e3edb44-5450-4446-950c-ff6c202f5ddd"/>
+			<Metadata name="Document.КадровоеПеремещение.TabularSection.Сотрудники.Attribute.Подразделение" id="46a50ddb-aeb5-4d8d-bb04-b2837791558f"/>
+			<Metadata name="Document.КадровоеПеремещение.TabularSection.Сотрудники" id="69eb9fd6-65c6-4479-808b-0d3869a8812a"/>
+			<Metadata name="Document.КадровоеПеремещение.TabularSection.Сотрудники.Attribute.Сотрудник" id="84fc343b-0cc9-4c05-a4df-898f012aea19"/>
+			<Metadata name="Document.КадровоеПеремещение.TabularSection.Сотрудники.Attribute.КатегорияДолжности" id="b7201954-8eff-4e4e-95ee-b5cc447deb62"/>
+		</Metadata>
+		<Metadata name="Document.КадровоеПеремещение.AdditionalIndexes" id="5c6b9442-f339-4f72-a2e7-1ccbc3163d2a.3" configVersion="486cded8c96f964eb8acbce0a584489e00000000"/>
+		<Metadata name="Document.КадровоеПеремещение.Help" id="5c6b9442-f339-4f72-a2e7-1ccbc3163d2a.1" configVersion="262077bf3bf83f40950e6ef58ff9bea200000000"/>
+		<Metadata name="Document.КадровоеПеремещение.ManagerModule" id="5c6b9442-f339-4f72-a2e7-1ccbc3163d2a.2" configVersion="6871068d879be8438092f00198a5eb1f00000000"/>
+		<Metadata name="Document.КадровоеПеремещение.ObjectModule" id="5c6b9442-f339-4f72-a2e7-1ccbc3163d2a.0" configVersion="bf4ec37eec5e14438d3ec1d536851bbe00000000"/>
+		<Metadata name="Document.ПриёмНаРаботу" id="d78147cf-8308-4bdf-add1-9328f1d0f961" configVersion="3697faf4d635bf43b06bdb1d1d0f0be000000000">
+			<Metadata name="Document.ПриёмНаРаботу.TabularSection.Сотрудники.Attribute.КатегорияДолжности" id="0f209945-36c2-4f1c-96b2-3d03d59b3930"/>
+			<Metadata name="Document.ПриёмНаРаботу.TabularSection.Сотрудники.Attribute.Сотрудник" id="5da3e827-9542-4e06-a300-8991c1397000"/>
+			<Metadata name="Document.ПриёмНаРаботу.TabularSection.Сотрудники.Attribute.Оклад" id="77faffb0-25c7-4d4a-a1e4-faf77dad2ee7"/>
+			<Metadata name="Document.ПриёмНаРаботу.TabularSection.Сотрудники.Attribute.Подразделение" id="82a0a032-ea3d-47f1-8c71-292694b25307"/>
+			<Metadata name="Document.ПриёмНаРаботу.TabularSection.Сотрудники" id="ca2fe0e9-05f5-4d99-b7be-6e3ea1676877"/>
+			<Metadata name="Document.ПриёмНаРаботу.TabularSection.Сотрудники.Attribute.Должность" id="f580b81b-e4e9-4d50-8928-000820dd2f8e"/>
+		</Metadata>
+		<Metadata name="Document.ПриёмНаРаботу.Form.ФормаДокумента" id="054b8e53-e2f2-4a3b-ad4f-139b72a7a4d6" configVersion="1d2345997ba0314198abe83f7d01b5be00000000"/>
+		<Metadata name="Document.ПриёмНаРаботу.Form.ФормаДокумента.Form" id="054b8e53-e2f2-4a3b-ad4f-139b72a7a4d6.0" configVersion="cacf66524613d24ab794d74b4798f47000000000"/>
+		<Metadata name="Document.ПриёмНаРаботу.ObjectModule" id="d78147cf-8308-4bdf-add1-9328f1d0f961.0" configVersion="1f834475f4b7cd4baf9f282959d6ea0a00000000"/>
+		<Metadata name="Document.ПриёмНаРаботу.Template.ТрудовойДоговор" id="c7f28c0c-3a0e-4b6d-97d0-bb3a9d9cbae5" configVersion="c960ad94f6c35646b0f95fe4d242c21000000000"/>
+		<Metadata name="Document.ПриёмНаРаботу.Template.ТрудовойДоговор.Template" id="c7f28c0c-3a0e-4b6d-97d0-bb3a9d9cbae5.0" configVersion="12cbeaa18546274c9a302e9e37b7220e00000000"/>
+		<Metadata name="Document.Увольнение" id="73d48317-6e3e-40aa-99ef-675be93b05e9" configVersion="fa743f1ebc4fc446820bcc58421bc35b00000000">
+			<Metadata name="Document.Увольнение.TabularSection.Сотрудники.Attribute.КатегорияДолжности" id="0b205cab-b94d-4f3d-a4db-8df35298584b"/>
+			<Metadata name="Document.Увольнение.TabularSection.Сотрудники.Attribute.Оклад" id="18225966-b903-412a-9c1b-dfb961f30a18"/>
+			<Metadata name="Document.Увольнение.TabularSection.Сотрудники" id="42df42a3-08c8-40c7-8bc7-74394c295e7a"/>
+			<Metadata name="Document.Увольнение.TabularSection.Сотрудники.Attribute.Сотрудник" id="744ec59d-aada-4e82-a398-9832ad8e09c0"/>
+			<Metadata name="Document.Увольнение.TabularSection.Сотрудники.Attribute.Подразделение" id="882c5225-661a-4efd-a4de-21806c56db3c"/>
+			<Metadata name="Document.Увольнение.TabularSection.Сотрудники.Attribute.Должность" id="d9bbd148-6833-476e-84e8-a6b8cb029d1b"/>
+		</Metadata>
+		<Metadata name="Document.Увольнение.AdditionalIndexes" id="73d48317-6e3e-40aa-99ef-675be93b05e9.3" configVersion="9b7965075fa29f41a792c7fb319cabb300000000"/>
+		<Metadata name="Document.Увольнение.Help" id="73d48317-6e3e-40aa-99ef-675be93b05e9.1" configVersion="aeadffaa81db2a4d8556d511187d275e00000000"/>
+		<Metadata name="Document.Увольнение.ManagerModule" id="73d48317-6e3e-40aa-99ef-675be93b05e9.2" configVersion="7eeb202ac19a2d47ac44ad68221935a700000000"/>
+		<Metadata name="Document.Увольнение.ObjectModule" id="73d48317-6e3e-40aa-99ef-675be93b05e9.0" configVersion="bbd2f8a1cae62f4f9deb5082d2029c2800000000"/>
+		<Metadata name="Enum.Категория" id="d7d754b9-0c2f-42b7-b9a0-3185422c06e8" configVersion="7ac4eb85d2a6334a9e4598fcbeb7655f00000000">
+			<Metadata name="Enum.Категория.EnumValue.Программирование" id="1574478f-d25f-4a1f-b351-d26eb2a91afb"/>
+			<Metadata name="Enum.Категория.EnumValue.Аналитика" id="d3fe9230-d82d-4e03-99db-454659c423a0"/>
+			<Metadata name="Enum.Категория.EnumValue.Техподдержка" id="d79ad576-d563-4a08-b619-97958228e418"/>
+			<Metadata name="Enum.Категория.EnumValue.Бухгалтерия" id="ff3af426-05cd-4b95-bd33-a5247996c10e"/>
+		</Metadata>
+		<Metadata name="Enum.ПричинаИзмененияСостояния" id="bf1661d0-ca81-4741-8591-8fe7af417348" configVersion="5a97c4212e35334a816697c87a6ace6b00000000">
+			<Metadata name="Enum.ПричинаИзмененияСостояния.EnumValue.Перемещение" id="2ad756f6-e3d8-46d4-9e5d-e67bf7762615"/>
+			<Metadata name="Enum.ПричинаИзмененияСостояния.EnumValue.Увольнение" id="aba4a59b-ce2d-411a-be57-98c5652e67ed"/>
+			<Metadata name="Enum.ПричинаИзмененияСостояния.EnumValue.ПриёмНаРаботу" id="b5f9a5de-b465-4e4c-9550-66785ec3e114"/>
+		</Metadata>
+		<Metadata name="InformationRegister.УчётПеремещения" id="6ff62d03-e82a-4fac-a17f-84f6068ff641" configVersion="3568dc2b906bc64fb35c2c359233a3ce00000000">
+			<Metadata name="InformationRegister.УчётПеремещения.Resource.Подразделение" id="53eb4319-aa68-45e2-b3d1-f5960d2a3677"/>
+			<Metadata name="InformationRegister.УчётПеремещения.Resource.Должность" id="5e5fa40c-a36b-475d-bd13-a622d5cf7578"/>
+			<Metadata name="InformationRegister.УчётПеремещения.Resource.КатегорияДолжности" id="5f30f08b-6dc5-4f00-ae8d-44c4e7f6218d"/>
+			<Metadata name="InformationRegister.УчётПеремещения.Resource.Месяц" id="759dcb82-84ae-4704-b2c9-5022bf4f3520"/>
+			<Metadata name="InformationRegister.УчётПеремещения.Dimension.Сотрудник" id="898d890d-5bf3-4b5b-bab2-3f3e5cad9e85"/>
+			<Metadata name="InformationRegister.УчётПеремещения.Resource.ПричинаИзмененияСостояния" id="a3041bff-d5b6-4104-8527-a9c958f1b54f"/>
+			<Metadata name="InformationRegister.УчётПеремещения.Resource.Оклад" id="fb668d84-8d29-4e4a-9bdb-3291b244fd32"/>
+		</Metadata>
+		<Metadata name="InformationRegister.УчётПеремещения.AdditionalIndexes" id="6ff62d03-e82a-4fac-a17f-84f6068ff641.3" configVersion="74977b0d7ce54548883a7af1dfa4116c00000000"/>
+		<Metadata name="InformationRegister.УчётПеремещения.Help" id="6ff62d03-e82a-4fac-a17f-84f6068ff641.0" configVersion="dce900b137f3684ea5c3c0c18f53006e00000000"/>
+		<Metadata name="InformationRegister.УчётПеремещения.ManagerModule" id="6ff62d03-e82a-4fac-a17f-84f6068ff641.2" configVersion="7f6996f772a93a428516fe1a5af16de300000000"/>
+		<Metadata name="InformationRegister.УчётПеремещения.RecordSetModule" id="6ff62d03-e82a-4fac-a17f-84f6068ff641.1" configVersion="7a37ed62052d394f92f88a6bc0be195400000000"/>
+		<Metadata name="InformationRegister.УчётСотрудников" id="438590fe-7b9f-4c91-87ec-84d38619dcaf" configVersion="cb83b46f9ab77d49902f4fc59c6aad2000000000">
+			<Metadata name="InformationRegister.УчётСотрудников.Resource.Подразделение" id="24c6d5f7-87ad-4b42-9150-3dd21a2ae385"/>
+			<Metadata name="InformationRegister.УчётСотрудников.Dimension.Сотрудник" id="484c453d-f7a6-4247-96f7-41ae470a9e4a"/>
+			<Metadata name="InformationRegister.УчётСотрудников.Resource.Месяц" id="4b1f7c60-ce04-41f9-91a2-d35bd72cfa36"/>
+			<Metadata name="InformationRegister.УчётСотрудников.Resource.КатегорияДолжности" id="8ee2b0d0-9663-4f74-b3ee-715bfcd5316e"/>
+			<Metadata name="InformationRegister.УчётСотрудников.Resource.ПричинаИзмененияСостояния" id="a1d97b28-bc14-45a3-8f71-b80c1044a35b"/>
+			<Metadata name="InformationRegister.УчётСотрудников.Resource.Оклад" id="b1252907-ef5c-4e03-8223-e307fbf5ecb8"/>
+			<Metadata name="InformationRegister.УчётСотрудников.Resource.Должность" id="c2f5ff0b-1b85-4b2b-841e-6cfee1ac27f9"/>
+		</Metadata>
+		<Metadata name="InformationRegister.УчётУвольнения" id="15ae75d3-9009-419f-ad5e-9f59b3a38ad9" configVersion="0b4b33f1a5d1684c8f52332d08ec692800000000">
+			<Metadata name="InformationRegister.УчётУвольнения.Resource.ПричинаИзмененияСостояния" id="00ac63d5-64c2-415e-bb9f-d21aa353b34f"/>
+			<Metadata name="InformationRegister.УчётУвольнения.Resource.Месяц" id="5e65f27f-7b56-46a2-9d75-aace72800970"/>
+			<Metadata name="InformationRegister.УчётУвольнения.Resource.Должность" id="8a9f2d57-7b35-411b-b5a7-28f48b6c3dbf"/>
+			<Metadata name="InformationRegister.УчётУвольнения.Resource.КатегорияДолжности" id="8aa801e6-240d-465a-9310-979309b0b307"/>
+			<Metadata name="InformationRegister.УчётУвольнения.Resource.Оклад" id="bca16b25-b9ce-40bc-8b78-39454847ae8f"/>
+			<Metadata name="InformationRegister.УчётУвольнения.Resource.Подразделение" id="ca892f3d-8f0f-4644-9bc7-0a6891313084"/>
+			<Metadata name="InformationRegister.УчётУвольнения.Dimension.Сотрудник" id="e92cbc9c-cc21-47b1-bb7f-c00c10ed6691"/>
+		</Metadata>
+		<Metadata name="InformationRegister.УчётУвольнения.AdditionalIndexes" id="15ae75d3-9009-419f-ad5e-9f59b3a38ad9.3" configVersion="cbcad6a76239b34fad40388b5af7c77800000000"/>
+		<Metadata name="InformationRegister.УчётУвольнения.Help" id="15ae75d3-9009-419f-ad5e-9f59b3a38ad9.0" configVersion="c14050f24edcf84a916ec93bfb13b0e000000000"/>
+		<Metadata name="InformationRegister.УчётУвольнения.ManagerModule" id="15ae75d3-9009-419f-ad5e-9f59b3a38ad9.2" configVersion="3976c0ccf57a40438106f15e5d16382600000000"/>
+		<Metadata name="InformationRegister.УчётУвольнения.RecordSetModule" id="15ae75d3-9009-419f-ad5e-9f59b3a38ad9.1" configVersion="3e085e0e4a35da4c85e7642e8beecb4900000000"/>
+		<Metadata name="Language.Русский" id="97e4744a-d711-4727-a8b6-ac07f9d51171" configVersion="2d98c35467fb234f8e92d6841fbbbfa500000000"/>
+		<Metadata name="Report.ОтчётПоПеремещениям" id="37625d4a-77b7-4133-9b84-0d368bf6edf3" configVersion="e38cf08941c27947aae3fc65fbe20c3700000000">
+			<Metadata name="Report.ОтчётПоПеремещениям.Attribute.Период" id="e147068d-5fa9-45a0-ab38-fedb1698c978"/>
+		</Metadata>
+		<Metadata name="Report.ОтчётПоПеремещениям.Form.ФормаОтчета" id="17fba3e6-335b-425e-8c50-e3e89d5b0475" configVersion="df0922264d5a894e842a6d132ae91fad00000000"/>
+		<Metadata name="Report.ОтчётПоПеремещениям.Form.ФормаОтчета.Form" id="17fba3e6-335b-425e-8c50-e3e89d5b0475.0" configVersion="7dd7f1ed7546154385d309f284e502df00000000"/>
+		<Metadata name="Report.ОтчётПоПеремещениям.Form.ФормаОтчета.Help" id="17fba3e6-335b-425e-8c50-e3e89d5b0475.1" configVersion="985accea3a138b48b26492e6f1b0f1e400000000"/>
+		<Metadata name="Report.ОтчётПоПеремещениям.Help" id="37625d4a-77b7-4133-9b84-0d368bf6edf3.1" configVersion="87d8dc148f4fc545ad3c4ceff503e62e00000000"/>
+		<Metadata name="Report.ОтчётПоПеремещениям.ManagerModule" id="37625d4a-77b7-4133-9b84-0d368bf6edf3.2" configVersion="b6ac48c4766d6a4cb078903bb4256e9a00000000"/>
+		<Metadata name="Report.ОтчётПоПеремещениям.ObjectModule" id="37625d4a-77b7-4133-9b84-0d368bf6edf3.0" configVersion="0dce52236dee4549a3f53087eecfd06b00000000"/>
+		<Metadata name="Report.ОтчётПоПеремещениям.Template.Макет" id="7a00fdd1-a836-423b-b10a-96032beb1d24" configVersion="539c7e4bb2f87e46a708ee3327894dbd00000000"/>
+		<Metadata name="Report.ОтчётПоПеремещениям.Template.Макет.Template" id="7a00fdd1-a836-423b-b10a-96032beb1d24.0" configVersion="570a674aa4a4184dad536e96dbfd8b1e00000000"/>
+		<Metadata name="Report.ОтчётПоСотрудникам" id="2003553a-655a-4c12-8f48-b883a404b840" configVersion="0bc339361bcc5b409a8ef86c4a1a831b00000000">
+			<Metadata name="Report.ОтчётПоСотрудникам.Attribute.Период" id="49d4a7e8-6b5f-4382-bddc-5fe838bc4973"/>
+		</Metadata>
+		<Metadata name="Report.ОтчётПоСотрудникам.Form.ФормаОтчета" id="a647094b-f7eb-48fd-89f6-2d405e4f4d2c" configVersion="3d2bc85ede56e345be008819e000066200000000"/>
+		<Metadata name="Report.ОтчётПоСотрудникам.Form.ФормаОтчета.Form" id="a647094b-f7eb-48fd-89f6-2d405e4f4d2c.0" configVersion="42d82256b0bdc349b14fa77d0ad3bca900000000"/>
+		<Metadata name="Report.ОтчётПоСотрудникам.Template.Макет" id="22d24469-de23-45ca-9a21-179417001d1c" configVersion="4e538dc26c4e2c4c85b3babeb67d54a700000000"/>
+		<Metadata name="Report.ОтчётПоСотрудникам.Template.Макет.Template" id="22d24469-de23-45ca-9a21-179417001d1c.0" configVersion="cbdb1eff52f3dc4193e707ee6c48c75400000000"/>
+		<Metadata name="Report.ОтчётПоУвольнениям" id="696c7dbc-8cee-4518-87ae-8bba1ed63130" configVersion="84128f87bcae1e49a6180137d83cd23e00000000">
+			<Metadata name="Report.ОтчётПоУвольнениям.Attribute.Период" id="1c870ab7-c28d-440f-b80e-4318f3abfe8a"/>
+		</Metadata>
+		<Metadata name="Report.ОтчётПоУвольнениям.Form.ФормаОтчета" id="024eda8e-e1da-47b9-a290-fd8f0ef77a9d" configVersion="cca752a17370f74b956c5dedff5a0f2a00000000"/>
+		<Metadata name="Report.ОтчётПоУвольнениям.Form.ФормаОтчета.Form" id="024eda8e-e1da-47b9-a290-fd8f0ef77a9d.0" configVersion="aeb79095ca2bd940971ece67e7d70a8600000000"/>
+		<Metadata name="Report.ОтчётПоУвольнениям.Form.ФормаОтчета.Help" id="024eda8e-e1da-47b9-a290-fd8f0ef77a9d.1" configVersion="ecd0e9713d4c024b81a2342903f0b03800000000"/>
+		<Metadata name="Report.ОтчётПоУвольнениям.Help" id="696c7dbc-8cee-4518-87ae-8bba1ed63130.1" configVersion="949a758d53b5564fa6677b1ee0911ca000000000"/>
+		<Metadata name="Report.ОтчётПоУвольнениям.ManagerModule" id="696c7dbc-8cee-4518-87ae-8bba1ed63130.2" configVersion="cadcd71f5f940f438bef8015be0f007a00000000"/>
+		<Metadata name="Report.ОтчётПоУвольнениям.ObjectModule" id="696c7dbc-8cee-4518-87ae-8bba1ed63130.0" configVersion="7f10bc6708ca214fa1a7c054396d3c4c00000000"/>
+		<Metadata name="Report.ОтчётПоУвольнениям.Template.Макет" id="aceec9ce-1210-40f5-b2c2-ac4e4468676a" configVersion="2ab81da39c49dc4c8d44d507007338f600000000"/>
+		<Metadata name="Report.ОтчётПоУвольнениям.Template.Макет.Template" id="aceec9ce-1210-40f5-b2c2-ac4e4468676a.0" configVersion="09f1dfa688b7c74ca743ee4c910a0db300000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
