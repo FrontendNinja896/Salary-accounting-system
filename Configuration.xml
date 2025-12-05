@@ -245,6 +245,9 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Role>Администратор</Role>
+			<Role>Менеджер</Role>
+			<Role>Руководитель</Role>
 			<CommonForm>РабочийСтол</CommonForm>
 			<Catalog>Сотрудник</Catalog>
 			<Catalog>Должность</Catalog>

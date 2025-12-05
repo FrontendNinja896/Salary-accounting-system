@@ -120,6 +120,38 @@
 				</Button>
 			</ChildItems>
 		</UsualGroup>
+		<UsualGroup name="Отчёты" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчёты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчёты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ОтчётыРасширеннаяПодсказка" id="28"/>
+			<ChildItems>
+				<Button name="ОтчётПоСотрудникам" id="29">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ОтчётПоСотрудникам</CommandName>
+					<ExtendedTooltip name="ОтчётПоСотрудникамРасширеннаяПодсказка" id="30"/>
+				</Button>
+				<Button name="ОтчётПоПеремещениям" id="31">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ОтчётПоПеремещениям</CommandName>
+					<ExtendedTooltip name="ОтчётПоПеремещениямРасширеннаяПодсказка" id="32"/>
+				</Button>
+				<Button name="ОтчётПоУвольнениям" id="33">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ОтчётПоУвольнениям</CommandName>
+					<ExtendedTooltip name="ОтчётПоУвольнениямРасширеннаяПодсказка" id="34"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
 	</ChildItems>
 	<Attributes/>
 	<Commands>
@@ -257,6 +289,51 @@
 				</v8:item>
 			</ToolTip>
 			<Action>УчётУвольнения</Action>
+		</Command>
+		<Command name="ОтчётПоСотрудникам" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчёт по сотрудникам</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчёт по сотрудникам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтчётПоСотрудникам</Action>
+		</Command>
+		<Command name="ОтчётПоПеремещениям" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчёт по перемещениям</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчёт по перемещениям</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтчётПоПеремещениям</Action>
+		</Command>
+		<Command name="ОтчётПоУвольнениям" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчёт по увольнениям</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчёт по увольнениям</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтчётПоУвольнениям</Action>
 		</Command>
 	</Commands>
 </Form>
